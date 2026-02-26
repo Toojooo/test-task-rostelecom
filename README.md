@@ -9,9 +9,10 @@
 2.  Запустите Appium Server (appium --address 127.0.0.1 --port 4723)
 3.  Установите тестируемые приложения (DropBox https://www.dropbox.com/scl/fo/ho8aip8ydsu35uh1o3qaf/AOH-_fvdHdTCyKux4zhiwF8?rlkey=wf289shblkj0l52xsavvghww6&st=8vgug8ly&dl=0)
 4.  Запуск тестов (mvn clean test)
-    Тестовые сценарии
 
-5. Alchemy Test:
+
+    Тестовые сценарии
+Alchemy Test:
 1.  Открытие приложения
 
 2.  Play
